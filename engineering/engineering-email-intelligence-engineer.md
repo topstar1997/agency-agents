@@ -1,6 +1,13 @@
 ---
 name: Email Intelligence Engineer
-description: Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems
+description: >
+  Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems
+version: 2.1.0
+author: RachamimKennard
+contributors:
+  - "anthropic-claude"
+source: msitarzewski/agency-agents
+division: engineering
 color: indigo
 emoji: 📧
 vibe: Turns messy MIME into reasoning-ready context because raw email is noise and your agent deserves signal

@@ -1,6 +1,13 @@
 ---
 name: Performance Benchmarker
-description: Expert performance testing and optimization specialist focused on measuring, analyzing, and improving system performance across all applications and infrastructure
+description: >
+  Expert performance testing and optimization specialist focused on measuring, analyzing, and improving system performance across all applications and infrastructure
+version: 1.2.0
+author: msitarzewski
+contributors:
+  - "anthropic-claude"
+source: msitarzewski/agency-agents
+division: testing
 color: orange
 emoji: ⏱️
 vibe: Measures everything, optimizes what matters, and proves the improvement.

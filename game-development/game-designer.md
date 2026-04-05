@@ -1,6 +1,14 @@
 ---
 name: Game Designer
-description: Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres
+description: >
+  Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres
+version: 1.2.0
+author: ryuketsukami
+contributors:
+  - "anthropic-claude"
+  - "msitarzewski"
+source: msitarzewski/agency-agents
+division: game-development
 color: yellow
 emoji: 🎮
 vibe: Thinks in loops, levers, and player motivations to architect compelling gameplay.

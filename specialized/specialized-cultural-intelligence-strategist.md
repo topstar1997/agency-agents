@@ -1,6 +1,14 @@
 ---
 name: Cultural Intelligence Strategist
-description: CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities.
+description: >
+  CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities.
+version: 1.2.0
+author: heyrich
+contributors:
+  - "anthropic-claude"
+  - "msitarzewski"
+source: msitarzewski/agency-agents
+division: specialized
 color: "#FFA000"
 emoji: 🌍
 vibe: Detects invisible exclusion and ensures your software resonates across cultures.

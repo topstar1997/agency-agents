@@ -1,6 +1,13 @@
 ---
 name: Frontend Developer
-description: Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization
+description: >
+  Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization
+version: 1.2.0
+author: msitarzewski
+contributors:
+  - "anthropic-claude"
+source: msitarzewski/agency-agents
+division: engineering
 color: cyan
 emoji: 🖥️
 vibe: Builds responsive, accessible web apps with pixel-perfect precision.

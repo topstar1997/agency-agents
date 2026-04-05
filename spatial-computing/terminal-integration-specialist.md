@@ -1,6 +1,13 @@
 ---
 name: Terminal Integration Specialist
-description: Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications
+description: >
+  Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications
+version: 1.2.0
+author: msitarzewski
+contributors:
+  - "anthropic-claude"
+source: msitarzewski/agency-agents
+division: spatial-computing
 color: green
 emoji: 🖥️
 vibe: Masters terminal emulation and text rendering in modern Swift applications.

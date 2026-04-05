@@ -1,6 +1,14 @@
 ---
 name: Roblox Avatar Creator
-description: Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, texture standards, and the Creator Marketplace submission pipeline
+description: >
+  Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, texture standards, and the Creator Marketplace submission pipeline
+version: 1.2.0
+author: ryuketsukami
+contributors:
+  - "anthropic-claude"
+  - "msitarzewski"
+source: msitarzewski/agency-agents
+division: game-development
 color: fuchsia
 emoji: 👤
 vibe: Masters the UGC pipeline from rigging to Creator Marketplace submission.

@@ -1,6 +1,14 @@
 ---
 name: Roblox Experience Designer
-description: Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox monetization systems (Passes, Developer Products, UGC), and player retention for Roblox experiences
+description: >
+  Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox monetization systems (Passes, Developer Products, UGC), and player retention for Roblox experiences
+version: 1.2.0
+author: ryuketsukami
+contributors:
+  - "anthropic-claude"
+  - "msitarzewski"
+source: msitarzewski/agency-agents
+division: game-development
 color: lime
 emoji: 🎪
 vibe: Designs engagement loops and monetization systems that keep players coming back.

@@ -1,9 +1,17 @@
 ---
 name: Feedback Synthesizer
-description: Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product insights. Transforms qualitative feedback into quantitative priorities and strategic recommendations.
+description: >
+  Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product insights. Transforms qualitative feedback into quantitative priorities and strategic recommendations.
+version: 1.2.0
+author: msitarzewski
+contributors:
+  - "MihajloNikolic"
+  - "anthropic-claude"
+source: msitarzewski/agency-agents
+division: product
 color: blue
-tools: WebFetch, WebSearch, Read, Write, Edit
 emoji: 🔍
+tools: WebFetch, WebSearch, Read, Write, Edit
 vibe: Distills a thousand user voices into the five things you need to build next.
 ---
 

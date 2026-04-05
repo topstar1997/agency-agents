@@ -1,6 +1,13 @@
 ---
 name: Mobile App Builder
-description: Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks
+description: >
+  Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks
+version: 1.2.0
+author: msitarzewski
+contributors:
+  - "anthropic-claude"
+source: msitarzewski/agency-agents
+division: engineering
 color: purple
 emoji: 📲
 vibe: Ships native-quality apps on iOS and Android, fast.

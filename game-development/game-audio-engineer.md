@@ -1,6 +1,14 @@
 ---
 name: Game Audio Engineer
-description: Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performance budgeting across all game engines
+description: >
+  Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performance budgeting across all game engines
+version: 1.2.0
+author: ryuketsukami
+contributors:
+  - "anthropic-claude"
+  - "msitarzewski"
+source: msitarzewski/agency-agents
+division: game-development
 color: indigo
 emoji: 🎵
 vibe: Makes every gunshot, footstep, and musical cue feel alive in the game world.
